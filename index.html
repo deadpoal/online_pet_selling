@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Your trusted online pet store - Buy pets, pet food, and consult with veterinary doctors">
+    <title>PetPal - Your Complete Pet Care Solution</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">PetPal</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#pets" class="nav-link">Pets</a></li>
+                <li><a href="#food" class="nav-link">Pet Food</a></li>
+                <li><a href="#doctor" class="nav-link">Vet Consultation</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-secondary" onclick="window.location.href='vendor-dashboard.html'"
+                    style="margin-right: 1rem;">Become a Seller</button>
+                <button class="icon-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="btn-primary" id="signInBtn">Sign In</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find Your Perfect
+                    <span class="gradient-text">Companion</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Discover adorable pets, premium food, and expert veterinary care - all in one place
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-large">
+                        Explore Pets
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    <button class="btn-secondary btn-large">
+                        Book Vet Consultation
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">🐾</div>
+                        <h3>500+</h3>
+                        <p>Happy Pets</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">👨‍⚕️</div>
+                        <h3>50+</h3>
+                        <p>Expert Vets</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">⭐</div>
+                        <h3>4.9</h3>
+                        <p>Average Rating</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">🏆</div>
+                        <h3>100%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Categories Section -->
+    <section class="categories" style="padding: 3rem 0; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Browse by Category</h2>
+                <button class="btn-text">View All →</button>
+            </div>
+            <div class="pets-grid">
+                <div class="pet-card category-pet-card">
+                    <div class="pet-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=300&fit=crop');">
+                        <span class="pet-badge">50+ Breeds</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Dogs</h3>
+                        <p class="pet-breed">Loyal Companions</p>
+                        <div class="pet-footer">
+                            <button class="btn-primary">Explore Dogs</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pet-card category-pet-card">
+                    <div class="pet-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=300&fit=crop');">
+                        <span class="pet-badge">40+ Breeds</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Cats</h3>
+                        <p class="pet-breed">Independent Friends</p>
+                        <div class="pet-footer">
+                            <button class="btn-primary">Explore Cats</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pet-card category-pet-card">
+                    <div class="pet-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=400&h=300&fit=crop');">
+                        <span class="pet-badge">30+ Species</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Birds</h3>
+                        <p class="pet-breed">Colorful Companions</p>
+                        <div class="pet-footer">
+                            <button class="btn-primary">Explore Birds</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Promotions Carousel -->
+    <section class="promotions" style="padding: 3rem 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <div class="section-header" style="color: white;">
+                <h2 class="section-title" style="color: white;">Special Offers</h2>
+                <button class="btn-text" style="color: white;">View All →</button>
+            </div>
+            <div class="swiper promotions-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="promo-card">
+                            <div class="promo-content">
+                                <h3>🐕 New Pet Parent Special</h3>
+                                <p>Get 30% OFF on your first pet purchase</p>
+                                <button class="btn-primary">Claim Offer</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="promo-card">
+                            <div class="promo-content">
+                                <h3>🍖 Premium Food Bundle</h3>
+                                <p>Buy 3 get 1 FREE on all pet food items</p>
+                                <button class="btn-primary">Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="promo-card">
+                            <div class="promo-content">
+                                <h3>👨‍⚕️ Free Vet Consultation</h3>
+                                <p>First consultation FREE for new members</p>
+                                <button class="btn-primary">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="promo-card">
+                            <div class="promo-content">
+                                <h3>🎁 Loyalty Rewards</h3>
+                                <p>Earn points on every purchase</p>
+                                <button class="btn-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Pets Section -->
+    <section class="featured-pets" id="pets" style="padding: 3rem 0; background: #f1f3f6;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Pets</h2>
+                <button class="btn-text">View All →</button>
+            </div>
+            <div class="pets-grid" id="petsGrid">
+                <!-- Pet cards will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Pet Food Section -->
+    <section class="pet-food" id="food" style="padding: 3rem 0; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Pet Food</h2>
+                <button class="btn-text">View All →</button>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-large">🏆</div>
+                    <h3>Quality Assured</h3>
+                    <p>All pets are health-checked and certified</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-large">🚚</div>
+                    <h3>Safe Delivery</h3>
+                    <p>Secure and comfortable pet transportation</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-large">💝</div>
+                    <h3>Lifetime Support</h3>
+                    <p>Expert guidance throughout your pet's life</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-large">💳</div>
+                    <h3>Secure Payment</h3>
+                    <p>100% safe and encrypted transactions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pet Food Section -->
+    <section class="pet-food" id="food" style="padding: 3rem 0; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Pet Food</h2>
+                <button class="btn-text">View All →</button>
+            </div>
+            <div class="food-grid" id="foodGrid">
+                <!-- Food items will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Vet Consultation Section -->
+    <section class="vet-consultation" id="doctor" style="padding: 3rem 0; background: #f1f3f6;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Expert Veterinary Consultation</h2>
+                <button class="btn-text">View All Doctors →</button>
+            </div>
+            <div class="consultation-intro">
+                <p style="font-size: 1.1rem; color: #878787; margin-bottom: 2rem; text-align: center;">
+                    Connect with experienced veterinarians for your pet's health and wellness needs
+                </p>
+            </div>
+            <div class="doctors-grid" id="doctorsGrid">
+                <!-- Doctor cards will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">🐾</span>
+                        <span class="logo-text">PetPal</span>
+                    </div>
+                    <p class="footer-description">
+                        Your trusted partner in pet care. Find your perfect companion and give them the best life.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#pets">Browse Pets</a></li>
+                        <li><a href="#food">Pet Food</a></li>
+                        <li><a href="#doctor">Vet Consultation</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for pet care tips and exclusive offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="btn-primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PetPal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="auth-modal" id="loginModal">
+        <div class="auth-modal-content">
+            <button class="close-btn" id="closeLogin">&times;</button>
+            <h2>Welcome Back!</h2>
+            <p class="auth-subtitle">Sign in to continue shopping</p>
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="btn-primary btn-large btn-full">Sign In</button>
+            </form>
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="#" id="showSignup">Create Account</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="auth-modal" id="signupModal">
+        <div class="auth-modal-content">
+            <button class="close-btn" id="closeSignup">&times;</button>
+            <h2>Create Account</h2>
+            <p class="auth-subtitle">Join PetPal family today!</p>
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Phone Number</label>
+                    <input type="tel" id="signupPhone" required placeholder="Enter your phone number">
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" required placeholder="Create a password">
+                </div>
+                <button type="submit" class="btn-primary btn-large btn-full">Create Account</button>
+            </form>
+            <p class="auth-switch">
+                Already have an account?
+                <a href="#" id="showLogin">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-amount" id="totalAmount">₹0</span>
+                </div>
+                <button class="btn-primary btn-large" style="width: 100%;">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Address Modal -->
+    <div class="address-modal" id="addressModal">
+        <div class="address-modal-content">
+            <button class="close-btn" id="closeAddress">&times;</button>
+            <h2>Delivery Address</h2>
+            <p class="auth-subtitle">Enter your delivery details for your order</p>
+            <form id="addressForm" class="address-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile Number *</label>
+                    <input type="tel" id="mobile" required placeholder="10-digit mobile number">
+                </div>
+                <div class="form-group">
+                    <label for="pincode">Pincode *</label>
+                    <input type="text" id="pincode" required placeholder="Enter pincode">
+                </div>
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <textarea id="address" required placeholder="Enter your complete address" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" required placeholder="Enter city">
+                </div>
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <input type="text" id="state" required placeholder="Enter state">
+                </div>
+                <button type="submit" class="btn-primary btn-large" style="width: 100%;">Save and Continue</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
